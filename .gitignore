@@ -11,12 +11,13 @@ yarn-debug.log*
 yarn-error.log*
 
 # Env files
-.env
-.env.local
 .env.*.local
 
 # IDEs y sistemas operativos
-.vscode/
 .idea/
 .DS_Store
 Thumbs.db
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
